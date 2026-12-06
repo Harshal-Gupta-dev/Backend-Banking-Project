@@ -14,7 +14,7 @@ const transactionRoute = require("./routes/transaction.routes")
 
 
 app.get("/",(req,res)=>{
-    console.log("ledger is working properly")
+    res.send("ledger is working properly")
 })
 
 app.use("/api/auth",authRoute)
